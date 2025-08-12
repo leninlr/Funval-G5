@@ -1,0 +1,17 @@
+*{
+    background-image: url(./fondo.jpg);
+    background-size: cover;
+}
+.parrafos {
+    color: rgb(224, 192, 8);
+}
+
+.caja1 {
+    color: aliceblue;
+    font-family: 'Courier New';
+}
+
+li{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(152, 117, 185);
+}
